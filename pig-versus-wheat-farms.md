@@ -1,5 +1,9 @@
 Assuming Freeserf core game uses the same rates as the original Settlers1/SerfCity game (I haven't verified but it looks correct):
 
+NOTE - just did some testing comparing original settlers game to Freeserf:
+* the *original game* is bugged, pig farms only ever consume a single wheat resource.  They will store four wheat, and use one, but then never use any more
+* in the original game a new pig farm starts with one pig, but in Freeserf it does not start with one.  The code appears intended to grant one pig but none appears when playing the game.  I will fix this in my version.  Also, I want to make the farmer start with *two* pigs so breeding makes more sense... and makes the pig farm slightly better
+
 Wheat farm pros:
 * very high output
 * no input
